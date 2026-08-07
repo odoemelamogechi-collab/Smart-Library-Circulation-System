@@ -1,0 +1,8 @@
+{"type":"Book","id":"ITM-0001","title":"Clean Code","author":"Robert C. Martin","year":2008,"borrowed":false,"accessCount":0,"isbn":"978-0132350884"}
+{"type":"Book","id":"ITM-0002","title":"Introduction to Algorithms","author":"Thomas Cormen","year":2009,"borrowed":false,"accessCount":0,"isbn":"978-0262033848"}
+{"type":"Book","id":"ITM-0003","title":"The Pragmatic Programmer","author":"Andrew Hunt","year":1999,"borrowed":false,"accessCount":0,"isbn":"978-0201616224"}
+{"type":"Magazine","id":"ITM-0004","title":"National Geographic","author":"Editorial Team","year":2024,"borrowed":false,"accessCount":0,"issueNumber":245}
+{"type":"Magazine","id":"ITM-0005","title":"TIME","author":"Editorial Team","year":2023,"borrowed":false,"accessCount":0,"issueNumber":118}
+{"type":"Journal","id":"ITM-0006","title":"Journal of Machine Learning Research","author":"Various Authors","year":2022,"borrowed":false,"accessCount":0,"field":"Computer Science","volume":"23"}
+{"type":"Magazine","id":"ITM-0007","title":"Sunshine","author":"Suzzy Shew","year":2022,"borrowed":false,"accessCount":0,"issueNumber":123}
+{"type":"Magazine","id":"ITM-0008","title":"Lucky greens","author":"Joe Hitch","year":2023,"borrowed":false,"accessCount":0,"issueNumber":8994}
